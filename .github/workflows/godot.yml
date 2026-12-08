@@ -63,7 +63,7 @@ jobs:
         if: github.event_name != 'pull_request'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
         if: github.event_name != 'pull_request'
 
       - name: Import project
