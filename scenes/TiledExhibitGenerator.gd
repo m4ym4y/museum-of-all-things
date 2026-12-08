@@ -196,8 +196,6 @@ func _create_next_room_candidate(last_room):
   }
   var hall_bounds = _create_hall_bounds(last_room, room_obj)
 
-  decorate_reserved_walls(last_room, hall_bounds, next_room_dir)
-
   _grid.reserve_zone(hall_bounds)
   _grid.reserve_zone(room_bounds)
 
@@ -321,35 +319,6 @@ func decorate_room(room):
 
   if !Engine.is_editor_hint() and not _no_props:
     decorate_room_center(center, width, length)
-
-func decorate_reserved_walls(last_room, hall_bounds, dir):
-  var hall_bounds_width = hall_bounds[1].x - hall_bounds[0].x
-  var hall_bounds_length = hall_bounds[1].z - hall_bounds[0].z
-  var planter_pos
-  var planter_rot = Vector3(0, 0, 0)
-
-  if abs(dir.x) > 0:
-    if abs(hall_bounds_length) < 1:
-      return
-    planter_pos = Vector3(
-      last_room.center.x + (last_room.width / 2) * dir.x,
-      _y,
-      (hall_bounds[1].z + hall_bounds[0].z) / 2.0
-    )
-  else:
-    if abs(hall_bounds_width) < 1:
-      return
-    planter_rot.y = PI / 2
-    planter_pos = Vector3(
-      (hall_bounds[1].x + hall_bounds[0].x) / 2.0,
-      _y,
-      last_room.center.z + (last_room.length / 2 + 1) * dir.z,
-    )
-
-  var planter = small_planter_scene.instantiate()
-  planter.rotation = planter_rot
-  planter.position = Util.gridToWorld(planter_pos) + dir
-  add_child(planter)
 
 func decorate_room_center(center, width, length):
   if width > 3 and length > 3:
