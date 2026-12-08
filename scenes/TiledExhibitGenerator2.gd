@@ -267,7 +267,7 @@ func _place_initial_hall():
   hall_obj.position = 4 * ((hall_rect[0] + hall_rect[1]) / 2)
   _halls_created.push_back(hall_rect)
   add_child(hall_obj)
-
+  hall_obj.init(
 
   return Vector3(1, 0, -2)
 
