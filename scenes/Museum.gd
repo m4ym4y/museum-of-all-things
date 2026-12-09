@@ -194,9 +194,14 @@ func _teleport_player(from_hall, to_hall, entry_to_exit=false):
       return
     var diff_from = _player.global_position - from_hall.position
     var rot_diff = Util.vecToRot(to_hall.to_dir) - Util.vecToRot(from_hall.to_dir)
+
+    # round to a number of quarter turns to prevent floating error
+    var qturns = int(round(rot_diff / (PI / 2)))
+    rot_diff = qturns * (PI / 2)
+
     _player.global_position = to_hall.position + diff_from.rotated(Vector3(0, 1, 0), rot_diff)
     if not _xr:
-      _player.global_rotation.y += rot_diff
+      _player.global_rotation.y = wrapf(_player.global_rotation.y + rot_diff, -PI, PI)
     else:
       _player.get_node("XRToolsPlayerBody").rotate_player(-rot_diff)
 

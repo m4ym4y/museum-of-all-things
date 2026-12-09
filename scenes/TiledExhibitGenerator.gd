@@ -294,7 +294,7 @@ func _create_hall_bounds(last_room, next_room):
 
 func decorate_entry(starting_hall, room_obj):
   var free_wall_pos = starting_hall.to_pos + 2 * starting_hall.to_dir
-  var free_wall_ori = Util.vecToOrientation(_grid, starting_hall.to_dir.rotated(Vector3.UP, PI / 2))
+  var free_wall_ori = Util.vecToOrientation(_grid, Util.turnLeft(starting_hall.to_dir))
   _grid.set_cell_item(free_wall_pos, FREE_WALL, free_wall_ori)
   add_item_slot([free_wall_pos - starting_hall.to_dir * 0.075, starting_hall.to_dir])
   add_item_slot([free_wall_pos + starting_hall.to_dir * 0.075, -starting_hall.to_dir])

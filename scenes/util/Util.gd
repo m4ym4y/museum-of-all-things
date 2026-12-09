@@ -4,6 +4,12 @@ const FLOOR_WOOD = 0
 const FLOOR_CARPET = 11
 const FLOOR_MARBLE = 12
 
+func turnLeft(v):
+  return Vector3(v.z, v.y, -v.x)
+
+func turnRight(v):
+  return Vector3(-v.z, v.y, v.x)
+
 func vecToRot(vec):
   if vec.z < -0.1:
     return 0.0
