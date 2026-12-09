@@ -57,11 +57,11 @@ static var DOWN = -1
 static func valid_hall_types(grid, hall_start, hall_dir):
   var hall_corner = hall_start + hall_dir
 
-  var hall_dir_right = hall_dir.rotated(Vector3.UP, 3 * PI / 2)
+  var hall_dir_right = Util.turnRight(hall_dir)
   var hall_exit_right = hall_corner + hall_dir_right
   var past_hall_exit_right = hall_corner + 2 * hall_dir_right
 
-  var hall_dir_left = hall_dir.rotated(Vector3.UP, PI / 2)
+  var hall_dir_left = Util.turnLeft(hall_dir)
   var hall_exit_left = hall_corner + hall_dir_left
   var past_hall_exit_left = hall_corner + 2 * hall_dir_left
 
@@ -95,7 +95,7 @@ static func valid_hall_types(grid, hall_start, hall_dir):
 
 func create_curve_hall(hall_start, hall_dir, is_right=true, level=FLAT):
   var ori = Util.vecToOrientation(_grid, hall_dir)
-  var ori_turn = Util.vecToOrientation(_grid, hall_dir.rotated(Vector3.UP, 3 * PI / 2))
+  var ori_turn = Util.vecToOrientation(_grid, Util.turnRight(hall_dir))
   var corner_ori = ori if is_right else ori_turn
   var hall_corner = hall_start + hall_dir
 
@@ -120,7 +120,7 @@ func create_curve_hall(hall_start, hall_dir, is_right=true, level=FLAT):
     _grid.set_cell_item(hall_corner - Vector3.UP, HALL_STAIRS_TURN, corner_ori)
     $Light.global_position = Util.gridToWorld(hall_corner)
 
-  var exit_hall_dir = hall_dir.rotated(Vector3.UP, (3 if is_right else 1) * PI / 2)
+  var exit_hall_dir = Util.turnRight(hall_dir) if is_right else Util.turnLeft(hall_dir)
   var exit_hall = hall_corner + exit_hall_dir
   var exit_ori = Util.vecToOrientation(_grid, exit_hall_dir)
   var exit_ori_neg = Util.vecToOrientation(_grid, -exit_hall_dir)
@@ -164,13 +164,13 @@ func init(grid, from_title, to_title, hall_start, hall_dir, _hall_type=[true, FL
   from_pos = hall_start
 
   from_sign.position = Util.gridToWorld(to_pos + to_dir * 0.65) - position
-  from_sign.position += to_dir.rotated(Vector3.UP, PI / 2).normalized() * 1.5
+  from_sign.position += Util.turnLeft(to_dir).normalized() * 1.5
   from_sign.rotation.y = Util.vecToRot(to_dir) + PI
   from_sign.text = from_title
   from_sign.visible = false
 
   to_sign.position = Util.gridToWorld(hall_start - hall_dir * 0.60) - position
-  to_sign.position -= hall_dir.rotated(Vector3.UP, PI / 2).normalized() * 1.5
+  to_sign.position -= Util.turnLeft(hall_dir).normalized() * 1.5
   to_sign.rotation.y = Util.vecToRot(hall_dir)
   to_sign.text = to_title
 
