@@ -55,5 +55,12 @@ func free_reserved_zone(p):
       z -= 1
     z += 1
 
+# check if p is in the neighborhood of a reserved cell
+func near_reserved_zone(p):
+  for zone in _reserved_zones:
+    if p.x >= zone[0].x - 1 and p.x <= zone[1].x + 1 and p.z >= zone[0].z - 1 and p.z <= zone[1].z + 1:
+      return true
+  return false
+
 func is_in_zone(p, zone):
   return p.x >= zone[0].x and p.x <= zone[1].x and p.z >= zone[0].z and p.z <= zone[1].z
