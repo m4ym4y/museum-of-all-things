@@ -57,7 +57,7 @@ script = ExtResource("2_y4oc8")
 name = "Media"
 corner_1 = Vector2(12, 60)
 corner_2 = Vector2(48, 96)
-exhibits = PackedStringArray("Bible", "The Beatles", "The Matrix", "Odyssey", "Gilgamesh", "Waiting for Godot", "Homestuck", "Star Trek", "Barbie (film)", "Neon Genesis Evangelion", "Hamlet", "Catan", "Twitter", "Vogue (magazine)", "Steamboat Willie", "The Count of Monte Cristo", "Wikipedia", "Minecraft")
+exhibits = PackedStringArray("Bible", "The Beatles", "The Matrix", "Odyssey", "Gilgamesh", "Waiting for Godot", "Homestuck", "Star Trek", "The Museum of All Things", "Neon Genesis Evangelion", "Hamlet", "Catan", "Twitter", "Vogue (magazine)", "Steamboat Willie", "The Count of Monte Cristo", "Wikipedia", "Minecraft")
 
 [resource]
 script = ExtResource("1_3ssej")
