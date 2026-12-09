@@ -155,16 +155,6 @@ script = ExtResource("4_l0d4h")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.848823, -2.06897)
 visible = false
 
-[node name="FailedVrAccept" type="AcceptDialog" parent="." unique_id=1373414413]
-process_mode = 3
-initial_position = 2
-dialog_text = "Failed to initialize OpenXR!
-
-Make sure you have a VR headet plugged in and an OpenXR provider configured.
-
-If you didn't mean to use VR, download a non-OpenXR version of the Musem of All Things."
-dialog_close_on_escape = false
-
 [node name="MenuPivotTimer" type="Timer" parent="." unique_id=1356434976]
 one_shot = true
 
@@ -181,5 +171,4 @@ one_shot = true
 [connection signal="button_released" from="XROrigin3D/HandTrackingAimLeft" to="." method="_on_hand_tracking_aim_left_button_released"]
 [connection signal="button_pressed" from="XROrigin3D/HandTrackingAimRight" to="." method="_on_hand_tracking_aim_right_button_pressed"]
 [connection signal="button_released" from="XROrigin3D/HandTrackingAimRight" to="." method="_on_hand_tracking_aim_right_button_released"]
-[connection signal="confirmed" from="FailedVrAccept" to="." method="_failed_vr_accept_confirmed"]
 [connection signal="timeout" from="MenuPivotTimer" to="." method="_on_menu_pivot_timer_timeout"]

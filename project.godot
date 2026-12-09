@@ -43,7 +43,6 @@ LanguageManager="*res://scenes/util/LanguageManager.gd"
 
 window/size/viewport_width=1280
 window/size/viewport_height=800
-window/subwindows/embed_subwindows=false
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 

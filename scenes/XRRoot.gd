@@ -62,8 +62,8 @@ func _ready():
       _on_hand_tracking_left_tracking_changed(left_hand_tracking.get_has_tracking_data())
       _on_hand_tracking_right_tracking_changed(right_hand_tracking.get_has_tracking_data())
     else:
-      $FailedVrAccept.popup()
-      get_tree().paused = true
+      OS.alert("Failed to initialize OpenXR!\n\nMake sure you have a VR headset plugged in and an OpenXR provider configured.\n\nIf you didn't mean to use VR, download a non-OpenXR version of the Museum of All Things.")
+      get_tree().quit()
       return
 
   if Util.is_webxr():
