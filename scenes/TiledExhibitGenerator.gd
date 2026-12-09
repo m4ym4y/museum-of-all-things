@@ -16,6 +16,7 @@ signal exit_added(exit)
 var entry
 var exits = []
 
+
 var _room_count: int:
   get:
     return len(_room_list.keys())
@@ -63,6 +64,7 @@ const HALL_STAIRS_TURN = 18
 const MARKER = 8
 const BENCH = 9
 const FREE_WALL = 10
+const HALL_TILES = [INTERNAL_HALL, INTERNAL_HALL_TURN, HALL_STAIRS_UP, HALL_STAIRS_DOWN, HALL_STAIRS_TURN]
 
 const DIRECTIONS = [Vector3(1, 0, 0), Vector3(0, 0, 1), Vector3(-1, 0, 0), Vector3(0, 0, -1)]
 
@@ -162,6 +164,8 @@ func _create_next_room_candidate(last_room):
   var room_center
   var room_bounds
   var next_room_dir
+  var room_obj
+  var hall_bounds
 
   room_width = _rand_dim()
   room_length = _rand_dim()
@@ -181,20 +185,24 @@ func _create_next_room_candidate(last_room):
 
     # check if we found a valid room placement
     room_bounds = room_to_bounds(room_center, room_width, room_length)
-    if not overlaps_room(room_bounds[0], room_bounds[1], _y):
-      next_room_dir = dir
-      failed = false
-      break
+    if overlaps_room(room_bounds[0], room_bounds[1], _y):
+      continue
+
+    room_obj = {
+      "center": room_center,
+      "width": room_width,
+      "length": room_length,
+    }
+    hall_bounds = _find_clear_hall(last_room, room_obj)
+    if hall_bounds == null:
+      continue
+
+    next_room_dir = dir
+    failed = false
+    break
 
   if failed:
     return
-
-  var room_obj = {
-    "center": room_center,
-    "width": room_width,
-    "length": room_length,
-  }
-  var hall_bounds = _create_hall_bounds(last_room, room_obj)
 
   _grid.reserve_zone(hall_bounds)
   _grid.reserve_zone(room_bounds)
@@ -276,21 +284,38 @@ func _clear_scenery_in_area(h1, h2):
       if p.x >= wh1.x and p.x <= wh2.x and p.z >= wh1.z and p.z <= wh2.z:
         c.queue_free()
 
-func _create_hall_bounds(last_room, next_room):
+func _find_clear_hall(last_room, next_room):
+  var along_x = last_room.center.x != next_room.center.x
+  var max_width = min(last_room.length, next_room.length) if along_x else min(last_room.width, next_room.width)
+  var width = _rng.randi_range(1, max_width)
+  while width >= 1:
+    var bounds = _create_hall_bounds(last_room, next_room, width)
+    if not _ring_has_hall_tiles(bounds[0], bounds[1]):
+      return bounds
+    width -= 1
+  return null
+
+func _create_hall_bounds(last_room, next_room, hall_width):
   var start_hall = vlt(last_room.center, next_room.center)
   var end_hall = vgt(last_room.center, next_room.center)
-  var hall_width
 
   if (start_hall - end_hall).x != 0:
-    hall_width = _rng.randi_range(1, min(last_room.length, next_room.length))
     start_hall -= Vector3(0, 0, hall_width / 2)
     end_hall += Vector3(0, 0, (hall_width - 1) / 2)
   else:
-    hall_width = _rng.randi_range(1, min(last_room.width, next_room.width))
     start_hall -= Vector3(hall_width / 2, 0, 0)
     end_hall += Vector3((hall_width - 1) / 2, 0, 0)
 
   return [start_hall, end_hall]
+
+# to prevent halls from overwriting hallways
+func _ring_has_hall_tiles(c1, c2):
+  for x in range(c1.x - 1, c2.x + 2):
+    for z in range(c1.z - 1, c2.z + 2):
+      for dy in [-1, 0, 1]:
+        if _grid.get_cell_item(Vector3(x, _y + dy, z)) in HALL_TILES:
+          return true
+  return false
 
 func decorate_entry(starting_hall, room_obj):
   var free_wall_pos = starting_hall.to_pos + 2 * starting_hall.to_dir

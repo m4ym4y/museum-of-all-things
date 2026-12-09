@@ -14,6 +14,7 @@ signal on_player_toward_entry
 @onready var to_sign = $ToSign
 @onready var floor_type
 
+static var RESERVED = 1
 static var WALL = 5
 static var INTERNAL_HALL = 7
 static var INTERNAL_HALL_TURN = 6
@@ -54,6 +55,9 @@ static var UP = 1
 static var FLAT = 0
 static var DOWN = -1
 
+static func _column_empty(grid, p):
+  return Util.only_types_in_cells(grid, [p - Vector3.UP, p, p + Vector3.UP, p + 2 * Vector3.UP], [-1])
+
 static func valid_hall_types(grid, hall_start, hall_dir):
   var hall_corner = hall_start + hall_dir
 
@@ -69,7 +73,7 @@ static func valid_hall_types(grid, hall_start, hall_dir):
   var corner_empty_neighbors = Util.cell_neighbors(grid, hall_corner - Vector3.UP, -1)
 
   if (
-    not Util.safe_overwrite(grid, hall_corner) or
+    not _column_empty(grid, hall_corner) or
     len(corner_empty_neighbors) != 4
   ):
     return []
@@ -85,11 +89,12 @@ static func valid_hall_types(grid, hall_start, hall_dir):
       grid.get_cell_item(past_hall_exit_right - Vector3.UP) == 1 and
       grid.get_cell_item(past_hall_exit_right) == 1
     ) and
-    Util.safe_overwrite(grid, hall_exit_right)
+    _column_empty(grid, hall_exit_right)
   ):
     valid_halls.append([true, FLAT])
-    valid_halls.append([true, UP])
-    valid_halls.append([true, DOWN])
+    if not grid.near_reserved_zone(hall_exit_right):
+      valid_halls.append([true, UP])
+      valid_halls.append([true, DOWN])
 
   return valid_halls
 
