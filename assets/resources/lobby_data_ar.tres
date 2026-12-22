@@ -1,0 +1,56 @@
+[gd_resource type="Resource" script_class="LobbyData" format=3]
+
+[ext_resource type="Script" uid="uid://bdc8jjijlgjox" path="res://resource_definitions/LobbyData.gd" id="1_3ssej"]
+[ext_resource type="Script" uid="uid://ch3nm32ndlrbh" path="res://resource_definitions/LobbyWing.gd" id="2_y4oc8"]
+
+[sub_resource type="Resource" id="Resource_pgwi2"]
+script = ExtResource("2_y4oc8")
+name = "تكنولوجيا"
+corner_1 = Vector2(-68, -44)
+corner_2 = Vector2(-32, -8)
+exhibits = PackedStringArray("برمجة", "محرك ألعاب", "واقع افتراضي", "علم الحاسوب", "لينكس", "تشفير", "طباعة ثلاثية الأبعاد", "حاسوب", "إنترنت", "ذكاء اصطناعي", "نظام تشغيل", "شبكة حاسوب", "خوارزمية", "روبوت", "هاتف ذكي", "معالج دقيق", "قمر اصطناعي", "طائرة", "سيارة كهربائية")
+[sub_resource type="Resource" id="Resource_ooopd"]
+script = ExtResource("2_y4oc8")
+name = "ثقافة"
+corner_1 = Vector2(32, -44)
+corner_2 = Vector2(68, -8)
+exhibits = PackedStringArray("شطرنج", "ألعاب أولمبية", "خط عربي", "مطبخ عربي", "قهوة", "شاي", "شوكولاتة", "لغة عربية", "لغة يابانية", "أوريغامي", "عمارة إسلامية", "متحف", "مكتبة", "فلسفة", "علم النفس", "أساطير إغريقية", "كأس العالم", "كتابة")
+[sub_resource type="Resource" id="Resource_m2ope"]
+script = ExtResource("2_y4oc8")
+name = "علوم"
+corner_1 = Vector2(-44, -92)
+corner_2 = Vector2(-8, -36)
+exhibits = PackedStringArray("فيزياء", "كيمياء", "علم الأحياء", "رياضيات", "علم الفلك", "ثقب أسود", "نسبية عامة", "ميكانيكا الكم", "حمض نووي ريبوزي منقوص الأكسجين", "تطور", "بكتيريا", "فيروس", "جاذبية", "ضوء", "كهرباء", "ذرة", "جدول دوري", "درب التبانة", "مجموعة شمسية", "ديناصور", "فطر", "بركان", "ذهب", "بسترة")
+[sub_resource type="Resource" id="Resource_opuc1"]
+script = ExtResource("2_y4oc8")
+name = "جغرافيا"
+corner_1 = Vector2(8, -92)
+corner_2 = Vector2(44, -36)
+exhibits = PackedStringArray("البتراء", "الأردن", "البحر الميت", "جرش", "وادي رم", "جبل إفرست", "نهر النيل", "نهر الأمازون", "الصحراء الكبرى", "المحيط الهادئ", "القارة القطبية الجنوبية", "جبال الألب", "خندق ماريانا", "اليابان", "جبل فوجي", "القاهرة", "بغداد", "دمشق", "القدس", "مكة", "إسطنبول", "طوكيو", "التبت", "السنغال")
+[sub_resource type="Resource" id="Resource_qiy1c"]
+script = ExtResource("2_y4oc8")
+name = "فن"
+corner_1 = Vector2(-72, 12)
+corner_2 = Vector2(-36, 48)
+exhibits = PackedStringArray("موناليزا", "ليلة النجوم", "رسم", "نحت", "فسيفساء", "زخرفة إسلامية", "عمارة", "تصوير فوتوغرافي", "تكعيبية", "انطباعية", "سريالية", "عصر النهضة", "فن البكسل", "الموجة الكبيرة في كاناغاوا", "متحف اللوفر", "رسم زيتي", "ألوان مائية", "فخار", "زجاج معشق")
+[sub_resource type="Resource" id="Resource_l5mfx"]
+script = ExtResource("2_y4oc8")
+name = "أشخاص"
+corner_1 = Vector2(36, 12)
+corner_2 = Vector2(72, 48)
+exhibits = PackedStringArray("ابن الهيثم", "محمد بن موسى الخوارزمي", "ابن سينا", "ابن بطوطة", "ابن خلدون", "جابر بن حيان", "أبو بكر الرازي", "أبو القاسم الزهراوي", "ابن رشد", "الفارابي", "المتنبي", "ألبرت أينشتاين", "إسحاق نيوتن", "نيكولا تسلا", "ليوناردو دا فينشي", "آدا لوفلايس", "آلان تورنغ", "ماري كوري")
+[sub_resource type="Resource" id="Resource_bycfx"]
+script = ExtResource("2_y4oc8")
+name = "تاريخ"
+corner_1 = Vector2(-48, 60)
+corner_2 = Vector2(-12, 96)
+exhibits = PackedStringArray("مصر القديمة", "بلاد الرافدين", "الأنباط", "الدولة العباسية", "الدولة الأموية", "الأندلس", "مكتبة الإسكندرية", "بيت الحكمة", "طريق الحرير", "أهرامات الجيزة", "سور الصين العظيم", "تاج محل", "كولوسيوم", "بابل", "قرطاج", "الإمبراطورية الرومانية", "اليونان القديمة", "العصر الذهبي للإسلام")
+[sub_resource type="Resource" id="Resource_yimja"]
+script = ExtResource("2_y4oc8")
+name = "ميديا"
+corner_1 = Vector2(12, 60)
+corner_2 = Vector2(48, 96)
+exhibits = PackedStringArray("لعبة فيديو", "سينما", "أنمي", "مانغا", "رسوم متحركة", "قصص مصورة", "صحافة", "إذاعة", "بودكاست", "فيلم وثائقي", "رواية", "يوتيوب", "نينتندو", "بلاي ستيشن", "سوبر ماريو", "ماينكرافت", "تتريس", "باك مان")
+[resource]
+script = ExtResource("1_3ssej")
+wings = Array[ExtResource("2_y4oc8")]([SubResource("Resource_pgwi2"), SubResource("Resource_ooopd"), SubResource("Resource_m2ope"), SubResource("Resource_opuc1"), SubResource("Resource_qiy1c"), SubResource("Resource_l5mfx"), SubResource("Resource_bycfx"), SubResource("Resource_yimja")])
