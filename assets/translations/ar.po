@@ -1,0 +1,442 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Museum of All Things\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8-bit\n"
+"Language: ar\n"
+
+msgid "Enter the Museum"
+msgstr "ادخل المتحف!"
+
+msgid "Settings"
+msgstr "اعدادات"
+
+msgid "Quit"
+msgstr "خروج"
+
+msgid "The museum is currently unstaffed. Please refer to signage for information."
+msgstr "لا موظفين هنا في الوقت الحالي. انظر الى اللافته للمزيد من معلومات"
+
+msgid "English"
+msgstr "English"
+
+msgid "Spanish"
+msgstr "Español"
+
+msgid "Portuguese"
+msgstr "Português"
+
+msgid "French"
+msgstr "Français"
+
+msgid "Japanese"
+msgstr "日本語"
+
+msgid "Chinese"
+msgstr "中文"
+
+msgid "Arabic"
+msgstr "العربية"
+
+msgid "Are you sure you want to Quit?"
+msgstr "هل تريد حقا الخروج من المتحف؟"
+
+msgid "Yes"
+msgstr "نعم"
+
+msgid "No"
+msgstr "لا"
+
+msgid "Open Page in Browser"
+msgstr "افتح الصفحة في المتصفح"
+
+msgid "Paused"
+msgstr "متوقف"
+
+msgid " - Paused"
+msgstr "- متوقف"
+
+msgid "Lobby"
+msgstr "الردهة"
+
+msgid "Resume"
+msgstr "استمرار"
+
+msgid "Return to Lobby"
+msgstr "عد الى الردهة"
+
+msgid "Enter Exhibit Name"
+msgstr "دخل اسم المعرض"
+
+msgid "Go to Random Exhibit"
+msgstr "اذهب الى معرض عشوائي"
+
+msgid "Enter exhibit title"
+msgstr "أدخل عنوان المعرض"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Exhibit Found: \"\""
+msgstr "تم العثور على المعرض: \"\""
+
+msgid "OK / Exit"
+msgstr "موافق / خروج"
+
+msgid "VR Controls"
+msgstr "VR دوات التحكم بال"
+
+msgid "Restore Default Settings"
+msgstr "اعادة الاعدادات الافتراضية"
+
+msgid "Movement Style"
+msgstr "اسلوب الحركة"
+
+msgid "Teleportation (Left Trigger)"
+msgstr "انتقال فوري (الزناد  الأيسر)"
+
+msgid "Direct Movement (Left Analog Stick)"
+msgstr "حركة مباشرة (عصا التحكم اليسرى)"
+
+msgid "Direct Movement Speed"
+msgstr "سرعة الحركة المباشره"
+
+msgid "Camera Rotation Increment (Right Stick)"
+msgstr "مقدار زاوية دوران الكاميرا (عصا التحكم اليمنى)"
+
+msgid "Smooth Camera Rotation"
+msgstr "دوران سلس للكاميرا"
+
+msgid "Preparing Exhibit..."
+msgstr " جارٍ تجهيز المعرض..."
+
+msgid "Error Loading Exhibit."
+msgstr "حدث خطأ أثناء تحميل المعرض."
+
+msgid "Graphics"
+msgstr "غرافيكس"
+
+msgid "Audio"
+msgstr "الصوت"
+
+msgid "Data"
+msgstr "بيانات"
+
+msgid "Controls"
+msgstr "التحكم"
+
+msgid "Data Settings"
+msgstr "اعدادات البيانات"
+
+msgid "Cache"
+msgstr "ذاكرة التخزين المؤقت"
+
+msgid "Cache (calculating size...)"
+msgstr "ذاكرة التخزين المؤقت (جار حساب الحجم...)"
+
+msgid "Cache (%3.2f GB)"
+msgstr "ذاكرة التخزين المؤقت (%3.2f GB)"
+
+msgid "Clear Cache"
+msgstr "مسح ذاكرة التخزين المؤقت"
+
+msgid "Cache Size Limit"
+msgstr "الحد الاقصى لذاكرة التخزين المؤقت"
+
+msgid "Automatically limit cache size (on quit)"
+msgstr "تحديد حجم ذاكرة التخزين المؤقت تلقائيا (عند الخروج)"
+
+msgid "Graphics Settings"
+msgstr "اعدادات الغرافيكس"
+
+msgid "Render Scale"
+msgstr "Render مقياس"
+
+msgid "Fullscreen"
+msgstr "ملء الشاشة"
+
+msgid "Reflection Quality"
+msgstr "جودة الانعكاسات"
+
+msgid "Enable Reflections"
+msgstr "تفعيل الانعكاسات"
+
+msgid "Ambient Light Level"
+msgstr "مستوى الاضاءة المحيطية"
+
+msgid "Enable Indirect Lighting (SSIL)"
+msgstr "تفعيل الاضاءة الغير مباشرة (SSIL)"
+
+msgid "Render Distance"
+msgstr "Render مدى"
+
+msgid "Fog"
+msgstr "ضباب"
+
+msgid "Maximum FPS"
+msgstr "حد FPS الاقصى"
+
+msgid "Enable Fog"
+msgstr "تفعيل الضباب"
+
+msgid "Enable V-Sync"
+msgstr "تفعيل V-Sync"
+
+msgid "Limit FPS"
+msgstr "تقييد FPS"
+
+msgid "Post-Processing Effect"
+msgstr "تأثير ما بعد المعالجة"
+
+msgid "None"
+msgstr "لا شيء"
+
+msgid "CRT Filter"
+msgstr "CRT فلتر"
+
+msgid "Control Settings"
+msgstr "أعدادات التحكم"
+
+msgid "Mouse Sensitivity"
+msgstr "حساسية الفأرة"
+
+msgid "Invert Y-axis"
+msgstr "عكس المحور العمودي (Y)"
+
+msgid "Remap Inputs"
+msgstr "تخصيص الازرار"
+
+msgid "Move Forward"
+msgstr "حركة للامام"
+
+msgid "Move Back"
+msgstr "حركة للخلف"
+
+msgid "Strafe Left"
+msgstr "تحرك جانبيا لليسار"
+
+msgid "Strafe Right"
+msgstr "تحرك جانبيا لليمين"
+
+msgid "Jump"
+msgstr "قفز"
+
+msgid "Crouch"
+msgstr "انحناء"
+
+msgid "Interact"
+msgstr "تفاعل"
+
+msgid "Joypad Camera Deadzone"
+msgstr "المنطقه الميتة لكاميرا يد التحكم"
+
+msgid "Audio Settings"
+msgstr "اعدادات الصوت"
+
+msgid "Global Volume"
+msgstr "مستوى الصوت العام"
+
+msgid "Sound Effects Volume"
+msgstr "مستوى المؤثرات الصوتية"
+
+msgid "Ambience Volume"
+msgstr "مستوى الأصوات المحيطة"
+
+msgid "Music Volume"
+msgstr "مستوى الموسيقى"
+
+msgid "Enter VR"
+msgstr "ادخل وضع AR"
+
+msgid "Snap turning:"
+msgstr "دوران متقطع:"
+
+msgid "Y axis dead zone"
+msgstr "Y المنطقة الميتة للمحور"
+
+msgid "X axis dead zone"
+msgstr "X المنطقه الميتة للمحور"
+
+msgid "Haptics Scale"
+msgstr "مستوى الاهتزاز"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Reset"
+msgstr "اعادة ضبط"
+
+msgid "Height adjust:"
+msgstr "تعديل الارتفاع:"
+
+msgid "WebXR primary:"
+msgstr "وحدة WebXR الاساسية:"
+
+msgid "Auto"
+msgstr "تلقائي"
+
+msgid "Thumbstick"
+msgstr "عصا التحكم"
+
+msgid "Trackpad"
+msgstr "لوحة اللمس"
+
+msgid "Technology"
+msgstr "تكنولوجيا"
+
+msgid "Featured Technology Exhibits"
+msgstr "معارض تكنولوجيا مميزة"
+
+msgid "Science"
+msgstr "علوم"
+
+msgid "Featured Science Exhibits"
+msgstr "معارض علوم مميزة"
+
+msgid "Geography"
+msgstr "جغرافيا"
+
+msgid "Featured Geography Exhibits"
+msgstr "معارض جغرافيا مميزة"
+
+msgid "Culture"
+msgstr "ثقافه"
+
+msgid "Featured Culture Exhibits"
+msgstr "معارض ثقافية مميزة"
+
+msgid "Art"
+msgstr "فن"
+
+msgid "Featured Art Exhibits"
+msgstr "معارض فنية مميزة"
+
+msgid "People"
+msgstr "اشخاص"
+
+msgid "Featured People Exhibits"
+msgstr "معارض اشخاص مميزة"
+
+msgid "History"
+msgstr "تاريخ"
+
+msgid "Featured History Exhibits"
+msgstr "معارض تاريخ مميزة "
+
+msgid "Media"
+msgstr "ميديا"
+
+msgid "Featured Media Exhibits"
+msgstr "معارض ميديا مميزة"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Featured Search Exhibits"
+msgstr "ابحث في المواضيع المميزة"
+
+### scenes/Lobby.tscn Section
+
+msgid ""
+"[b]Welcome to the Museum of All Things![/b]\n"
+"\n"
+"[fill]This museum is different from any you've visited in the physical world, so it may take a moment to get your bearings.[/fill]\n"
+"\n"
+"[b]The Lobby[/b]\n"
+"\n"
+"[fill]Right now you are in the museum's lobby, tailored to give you a pleasant starting point on your visit. If you ever wish to return here, you may simply open your museum menu (via \"Escape,\" \"Start,\" or by hitting \"Y\" on your right-hand controller in Virtual Reality) and select \"Return to Lobby.\"\n"
+"\n"
+"The lobby is divided into areas by subject, which are marked by signs and indicated on the maps in the entry hall behind you. In each of these areas, you will find many hallways into a range of fascinating exhibits.[/fill]"
+msgstr ""
+"[b]اهلا بك في متحف كل شيء![/b]\n"
+"\n"
+"[fill]هذا المتحف مختلف عن المتاحف التي زرتها في الحقيقة, لذلك قد تستغرق بعض الوقت حتى تتعرف على المكان.[/fill]\n"
+"\n"
+"[b]الردهة[/b]\n"
+"\n"
+"[fill]انت حاليا في الردهة, مصممة لاعطائك بداية مريحة لزيارتك. ان اردت العودة للردهة لاحقا, قم بفتح قائمة المتحف (بواسطة \"Escape,\" \"Start,\" او بزر \"Y\" بجهاز التحكم الايمن بوضع VR) ثم اختر \"عد الى الردهة.\"\n"
+"\n"
+"الردهة مقسمه لمناطق حسب مواضيع, مميزة بلافتات وعلى الخرائط في قاعة الدخول خلفك. في كل منطقه ستجد العديد من الممرات التي تقودك لمجموعة من المعارض المثيرة.[/fill]"
+
+msgid ""
+"[b]Museum Exhibits[/b]\n"
+"\n"
+"[fill]Exhibits are not made by hand-- they are generated procedurally by pulling images and textual data from Wikipedia and Wikimedia commons. This means any topic with a Wikipedia page can also be accessed as an exhibit in this museum!\n"
+"\n"
+"Furthermore, each exhibit contains many hallways connecting it to other exhibits. These hallways are determined based on the links in the current exhibit's Wikipedia article. You can move from exhibit to exhibit endlessly, following your curiosity.\n"
+"\n"
+"If you prefer to go straight to a particular subject, you may access the search terminal, at the end of the entry hall directly behind you. Simply enter your topic of interest into the terminal's interface, and it will create a hallway for you to walk straight there.[/fill]"
+msgstr ""
+"[b]معارض المتحف[/b]\n"
+"\n"
+"[fill]لم تصنع المعارض يدويا-- يتم صنعها تلقائيا عن طريق سحب البيانات والصور من ويكيبيديا. مما يعني ان اي موضوع في ويكيبيديا يمكن الوصول اليه كمعرض!!\n"
+"\n"
+"لذلك, كل معرض يتصل بممر يربطه بمعارض اخرى. هذه الممرات تعتمد على الروابط الموجودة في مقالة ويكيبيديا. لذلك يمكنك المرور من معرض لاخر بشكل لا نهائي, بناء على فضولك.\n"
+"\n"
+"ان اردت الذهاب الى موضوع مخصص, يمكنك الوصول الى طرفية البحث, في نهاية المدخل خلفك تماما. ببساطة ادخل الموضوع الذي تهتم به بواجهة الطرفية, وسيتم صنع ممر خاص الى قاعة هذا الموضوع لاجلك.[/fill]"
+
+### scenes/menu/TerminalMenu.tscn Section
+
+msgid ""
+"Welcome to the MoAT Custom Exhibit Terminal\n"
+"\n"
+"You may access a specific exhibit by selecting \"Enter Exhibit Name.\" Alternatively, you may ask for a random exhibit.\n"
+"\n"
+"Hit \"E\" on your keyboard to interact with the terminal, or press Y/△ if you are using a controller.\n"
+"\n"
+msgstr ""
+"اهلا بك في صانع المعارض المخصصة!\n"
+"\n"
+"يمكنك الوصول الى معرض مخصص عن طريق ضغط \"ادخل اسم المعرض.\" او يمكنك طلب معرض عشوائي.\n"
+"\n"
+"اضغط \"E\" على لوحة مفاتيحك للتفاعل مع الطرفية, او اضغط Y/△ ان كنت تستعمل يد تحكم.\n"
+"\n"
+
+msgid "Enter Exhibit Name "
+msgstr "ادخل اسم المعرض "
+
+msgid "Go to Random Exhibit "
+msgstr "اذهب لمعرض عشوائي "
+
+msgid ""
+"Enter the title of the exhibit you would like to acccess. A path will be routed and the door will open to the best matching exhibit.\n"
+"\n"
+msgstr ""
+"ادخل عنوان المعرض الذي تريد الوصول اليه. سيفتح باب الى اقرب نتيجة وسيتم وضع ممر للمعرض.\n"
+"\n"
+
+msgid "Enter exhibit title"
+msgstr "ادخل عنوان المعرض"
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Back"
+msgstr "رجوع"
+
+msgid "Exhibit Found: \"\"\n"
+msgstr "تم العثور على المعرض: \"\"\n"
+
+msgid ""
+"\n"
+"Proceed to your right to access this exhibit, or return to the terminal's main menu to access a different exhibit.\n"
+"\n"
+msgstr ""
+"\n"
+"تقدم على يمينك للوصول للمعرض, او ارجع الى صفحة الطرفية الرئيسية للوصول لمعرض اخر.\n"
+"\n"
+
+msgid "OK / Exit"
+msgstr "حسنا / خروج"
+
+msgid ""
+"We were unable to locate the exhibit that you requested. Please try a different exhibit.\n"
+"\n"
+msgstr ""
+"لم نستطع العثور على المعرض الذي طلبته. جرب معرضا اخر ارجوك.\n"
+"\n"
